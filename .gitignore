@@ -1,0 +1,5 @@
+.venv/
+nltk_data/
+tokenizer.pickle
+next_word_lstm.h5
+hamlet.txt
